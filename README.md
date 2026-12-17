@@ -8,6 +8,8 @@ Hyderabad, India (IST) · [LinkedIn](https://www.linkedin.com/in/umar-farooq-sk)
 
 **Open to full-time and contract engineering roles. Remote or India-eligible.**
 
+Deep dives: [Engineering portfolio and architecture notes](https://github.com/farooq-8627/engineering-portfolio)
+
 </div>
 
 ---
@@ -16,7 +18,7 @@ Hyderabad, India (IST) · [LinkedIn](https://www.linkedin.com/in/umar-farooq-sk)
 
 I build production TypeScript products end to end: Next.js and React frontends, typed Node and Hono APIs, multi-tenant data models, background jobs and AI agent systems. I work solo with AI coding agents as execution capacity and care about the engineering that makes software reliable in production: strict types, architecture boundaries, tests, CI gates, idempotent jobs, observability and clear security boundaries.
 
-Over the last 7 months I have shipped and operated a production SaaS core (SaaS Studio), a self-hosted AI coding environment on Cloudflare Containers (OpenCode Cloud), and a signal-led multi-agent outbound platform (Agentiny / Hermes). Most of this work is in private repositories. I can walk through the architecture and code in an interview.
+Over the last 7 months I have shipped and operated a production SaaS core (SaaS Studio), a self-hosted AI coding environment on Cloudflare Containers (OpenCode Cloud), and a signal-led multi-agent outbound platform (Agentiny / Hermes). Most of this work is in private repositories. Architecture deep dives and sanitized case studies are in [engineering-portfolio](https://github.com/farooq-8627/engineering-portfolio), and I can walk through the code in an interview.
 
 ---
 
@@ -78,6 +80,8 @@ Over the last 7 months I have shipped and operated a production SaaS core (SaaS 
 ---
 
 ## Selected work
+
+Full case studies with architecture diagrams, decisions, trade-offs and code references: [engineering-portfolio](https://github.com/farooq-8627/engineering-portfolio).
 
 ### SaaS Studio: production SaaS core and module system
 

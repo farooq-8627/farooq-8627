@@ -4,11 +4,9 @@
 
 ### Full-Stack Software Engineer · TypeScript · AI Systems · Cloud Infrastructure
 
-Hyderabad, India (IST) · [LinkedIn](https://www.linkedin.com/in/umar-farooq-sk) · [Email](mailto:farooq@reimaginy.dev) · [Website](https://reimaginy.dev)
+Hyderabad, India (IST) · [LinkedIn](https://www.linkedin.com/in/umar-farooq-sk) · [Email](mailto:farooq@reimaginy.dev) · [Website](https://reimaginy.dev) · [Engineering Portfolio](https://github.com/farooq-8627/engineering-portfolio)
 
-**Open to full-time and contract engineering roles. Remote or India-eligible.**
-
-Deep dives: [Engineering portfolio and architecture notes](https://github.com/farooq-8627/engineering-portfolio)
+**Open to full-time and contract roles: full-stack, AI and platform engineering. Remote or India-eligible.**
 
 </div>
 
@@ -18,7 +16,18 @@ Deep dives: [Engineering portfolio and architecture notes](https://github.com/fa
 
 I build production TypeScript products end to end: Next.js and React frontends, typed Node and Hono APIs, multi-tenant data models, background jobs and AI agent systems. I work solo with AI coding agents as execution capacity and care about the engineering that makes software reliable in production: strict types, architecture boundaries, tests, CI gates, idempotent jobs, observability and clear security boundaries.
 
-Over the last 7 months I have shipped and operated a production SaaS core (SaaS Studio), a self-hosted AI coding environment on Cloudflare Containers (OpenCode Cloud), and a signal-led multi-agent outbound platform (Agentiny / Hermes). Most of this work is in private repositories. Architecture deep dives and sanitized case studies are in [engineering-portfolio](https://github.com/farooq-8627/engineering-portfolio), and I can walk through the code in an interview.
+Over the last 7 months I have shipped and operated a production SaaS core (SaaS Studio), a self-hosted AI coding environment on Cloudflare Containers (OpenCode Cloud), and a signal-led multi-agent outbound platform (Agentiny / Hermes). Most source code is private. Architecture deep dives, decisions and sanitized case studies are in [engineering-portfolio](https://github.com/farooq-8627/engineering-portfolio), and I can walk through the code in an interview.
+
+---
+
+## What I focus on
+
+| Area | What I build | Core tools |
+| --- | --- | --- |
+| **Full-stack product engineering** | Multi-tenant SaaS, dashboards, admin CRMs, booking and dispatch platforms, bilingual CMS sites | Next.js 16, React 19, TypeScript, Tailwind CSS v4, Hono, Drizzle, D1, Convex, PostgreSQL |
+| **AI systems and agents** | Metered AI runtime, tool loops, agent orchestration, MCP servers, approval gates, evals | Workers AI, AI SDK, MCP, OpenCode, Claude Code, Codex, Hermes |
+| **Cloud and DevOps** | Workers, containers, Durable Objects, queues, cron, storage, deployments, health probes | Cloudflare Workers, Containers, Durable Objects, Queues, R2, Docker, OpenNext, GitHub Actions |
+| **Reliability and quality** | Tenant isolation, idempotency, retries, DLQ, checkpoints, audit logs, test gates | Playwright, Vitest, axe, Zod, architecture tests, gitleaks, evals |
 
 ---
 
@@ -52,30 +61,22 @@ Over the last 7 months I have shipped and operated a production SaaS core (SaaS 
 ![Convex](https://img.shields.io/badge/Convex-EE4B2B?style=flat-square&logo=convex&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 
-**Cloud and DevOps**
+**Cloud, DevOps and AI**
 
 ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Durable Objects](https://img.shields.io/badge/Durable%20Objects-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![Cloudflare Containers](https://img.shields.io/badge/Cloudflare%20Containers-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Durable Objects](https://img.shields.io/badge/Durable%20Objects-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![R2](https://img.shields.io/badge/R2-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![Queues](https://img.shields.io/badge/Queues-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![OpenNext](https://img.shields.io/badge/OpenNext-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Biome](https://img.shields.io/badge/Biome-60A5FA?style=flat-square&logo=biome&logoColor=white)
-![pnpm](https://img.shields.io/badge/pnpm-F69220?style=flat-square&logo=pnpm&logoColor=white)
-
-**AI and agents**
-
 ![Workers AI](https://img.shields.io/badge/Workers%20AI-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![AI SDK](https://img.shields.io/badge/AI%20SDK-000000?style=flat-square&logo=vercel&logoColor=white)
-![Claude API](https://img.shields.io/badge/Claude%20API-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![OpenAI API](https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-111827?style=flat-square)
 ![OpenCode](https://img.shields.io/badge/OpenCode-111827?style=flat-square)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![Codex](https://img.shields.io/badge/Codex-111827?style=flat-square&logo=openai&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-111827?style=flat-square)
-![Hermes](https://img.shields.io/badge/Hermes-111827?style=flat-square)
 
 ---
 
@@ -83,65 +84,26 @@ Over the last 7 months I have shipped and operated a production SaaS core (SaaS 
 
 Full case studies with architecture diagrams, decisions, trade-offs and code references: [engineering-portfolio](https://github.com/farooq-8627/engineering-portfolio).
 
-### SaaS Studio: production SaaS core and module system
-
-`Private` · `Next.js 16` · `React 19` · `TypeScript` · `Tailwind CSS v4` · `Hono` · `Drizzle / D1` · `R2` · `Cloudflare Queues` · `Durable Objects` · `Cron` · `AI SDK` · `MCP` · `better-auth` · `Playwright` · `Vitest` · `Biome`
-
-- Built a frozen production core that products clone and extend as modules, with multi-tenant auth and RBAC (owner, admin, member), tenant-bound repositories, audit logs, rate limits, feature flags, billing, metering and entitlements.
-- Built a metered AI and agent runtime on the AI SDK tool loop: every model call passes through one budget choke point, with durable approvals and resumable checkpoints.
-- Derived both REST routes and MCP tools from one `FeatureAction` contract with Zod schemas. Built queue-backed background jobs with idempotency keys, retries with backoff, dead-letter handling and approval gates.
-- Enforced architecture boundaries with dependency-cruiser, import and API checks, architecture tests, migration checks and one `pnpm gate` that runs lint, typecheck, tests, build, worker build, perf budget, gitleaks and evals.
-
-### OpenCode Cloud: self-hosted AI coding agent on Cloudflare
-
-`Private` · `Cloudflare Workers` · `Cloudflare Containers` · `Durable Objects` · `R2` · `Litestream` · `TypeScript` · `Wrangler`
-
-- Running OpenCode 2.5.1 in a `standard-4` Cloudflare microVM, served behind a Worker with Basic auth and a Durable Object control plane for start, keepalive and proxy.
-- Secrets stay out of the image: the Worker intercepts outbound HTTPS calls to the Workers AI API and injects the token. The VM only sees a placeholder.
-- Keepalive runs at three layers: a 5-minute Cron Trigger, a 60-second DO alarm and an inactivity timeout. Session state is replicated to R2 with Litestream and restored on boot.
-- Generated the Workers AI model catalog (27 text-generation models) from the Cloudflare API instead of hand-maintaining it, and added `/health` and `/diag` probes for version, config, browser tooling and a live model call.
-
-### Agentiny / Hermes: signal-led multi-agent outbound platform
-
-`Private` · `PostgreSQL` · `n8n` · `Gmail API` · `OpenCode` · `Hermes` · `Telegram` · `Slack` · `Python / TypeScript`
-
-- Built an agent runtime with one main agent and thin specialist workers for research, copy, qualification, follow-up, reply and warm-feed classification. Agents share one git-tracked skill library and write lessons back as rules.
-- Built the durable pipeline in Postgres: campaigns, leads, sends, replies, suppression and campaign history. n8n handles scheduled sends, Gmail watches and reply relays; Hermes writes the queue and never raw-sends.
-- Added deterministic safety gates: email verification, country compliance, suppression, pacing, mailbox routing and provider key rotation. Genuine replies and buyer-intent posts trigger notifications to Telegram and Slack.
-- Built and operated the agent stack with OpenCode, Claude Code and Codex as execution tools, with OpenCode Cloud as the hosted runtime.
-
-### SAC Developers: real-estate showcase and operations platform
-
-`Private` · `Next.js 16` · `React 19` · `Convex` · `Tailwind CSS v4` · `shadcn/ui` · `TanStack Table` · `Playwright` · `Vitest`
-
-- Public project site with an interactive SVG plot map that recolours live as plot status changes, plus pan and zoom, plot details and project media.
-- Admin panel for projects, plots, customers, enquiries, site visits, bookings and payments, with inline editing, search-or-create linking, a money ledger and printable receipts.
-- Convex provides the database, server functions, auth, file storage and realtime sync. The same status change in admin updates every open map without extra client code.
-
-### Itqan Al Amal: bilingual Arabic and English corporate site
-
-`Private` · `Next.js` · `Payload CMS` · `MongoDB Atlas` · `i18n / RTL` · `Playwright` · `Docker`
-
-- Bilingual Arabic and English site with RTL support, translated content collections, translation safety guards and statically generated locale routes.
-- Colocated Vercel functions with MongoDB Atlas in Mumbai, added Playwright coverage and Docker setup for local and production runs.
-
-### Hyderabad City Drivers: driver booking and dispatch platform
-
-`Private` · `Next.js 16` · `React 19` · `TypeScript` · `Tailwind CSS v4` · `Firestore` · `Google Maps` · `MSG91 SMS`
-
-- Customer booking with a live map picker, dynamic fare estimate, coupons and outstation and tourist packages.
-- Admin dispatch CRM with driver availability and assignment, booking status lifecycle, audit logs, reports and SMS alerts. Live at [hyderabadcitydrivers.com](https://hyderabadcitydrivers.com).
+| Project | What it is | Core stack |
+| --- | --- | --- |
+| **[SaaS Studio](https://github.com/farooq-8627/engineering-portfolio/blob/main/docs/case-studies/saas-studio.md)** | Production SaaS core: multi-tenant auth, RBAC, metered AI, agent runtime, REST + MCP actions, durable jobs and one CI gate | Next.js 16, React 19, TypeScript, Hono, Drizzle / D1, R2, Queues, Durable Objects, AI SDK, Playwright |
+| **[OpenCode Cloud](https://github.com/farooq-8627/engineering-portfolio/blob/main/docs/case-studies/opencode-cloud.md)** | OpenCode 2.5.1 on Cloudflare Containers behind a Worker and Durable Object control plane, with R2 Litestream backups and Workers AI | Cloudflare Workers, Containers, Durable Objects, R2, Litestream, TypeScript, Wrangler |
+| **[Agentiny / Hermes](https://github.com/farooq-8627/engineering-portfolio/blob/main/docs/case-studies/agentiny-hermes.md)** | Signal-led multi-agent outbound platform: shared skills, Postgres pipeline, n8n send/reply workflows and deterministic safety gates | PostgreSQL, n8n, Gmail API, OpenCode, Hermes, Telegram, Slack, Python / TypeScript |
+| **[SAC Developers](https://github.com/farooq-8627/engineering-portfolio/blob/main/docs/case-studies/sac-property.md)** | Real-estate showcase and operations platform with an interactive SVG plot map and admin panel | Next.js 16, React 19, Convex, Tailwind v4, shadcn/ui, TanStack Table, Playwright |
+| **[Itqan Al Amal](https://github.com/farooq-8627/engineering-portfolio/blob/main/docs/case-studies/itqan-al-amal.md)** | Bilingual Arabic and English corporate site with Payload CMS, RTL support and translation safety guards | Next.js, Payload CMS, MongoDB Atlas, i18n / RTL, Playwright, Docker |
+| **[Hyderabad City Drivers](https://github.com/farooq-8627/engineering-portfolio/blob/main/docs/case-studies/hyderabad-city-drivers.md)** | Driver booking and dispatch platform with live map picker, fare estimates, admin CRM and SMS alerts | Next.js 16, React 19, TypeScript, Firestore, Maps, MSG91 SMS |
 
 ---
 
-## How I work
+## Engineering principles
 
-- **End to end:** discovery, architecture, data model, API, UI, tests, deploy and support.
-- **Inside existing codebases:** read the contracts first, extend modules without breaking boundaries, keep TypeScript strict.
-- **Reliability:** idempotency keys, retries, DLQ, checkpoints, approval gates, audit logs, rate limits and tenant-scoped data access.
-- **AI systems:** deterministic code for deterministic steps, models for judgment, structured output with repair-then-hold, and evals.
-- **Testing:** Playwright end-to-end across desktop and mobile viewports, axe accessibility checks, Vitest, architecture tests and CI gates.
-- **AI-assisted delivery:** OpenCode, Claude Code and Codex as execution capacity, with human approval on side effects.
+- Deterministic code before model judgment.
+- Human approval for side effects.
+- Idempotency keys, retries, DLQ and resumable checkpoints.
+- Tenant boundaries in types and SQL, not code review.
+- One contract for REST, MCP and agent tools.
+- Secrets at the edge. Disposable compute, durable state.
+- Tests as adversarial probes. One gate before deploy.
 
 ---
 
@@ -164,6 +126,6 @@ Stats include private commits. Most production work is in private repositories; 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/umar-farooq-sk)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:farooq@reimaginy.dev)
 [![Website](https://img.shields.io/badge/Website-0891B2?style=flat-square&logo=googlechrome&logoColor=white)](https://reimaginy.dev)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/farooq-8627)
+[![Engineering Portfolio](https://img.shields.io/badge/Engineering%20Portfolio-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/farooq-8627/engineering-portfolio)
 
 Open to full-time and contract roles: full-stack engineer, AI engineer, platform engineer. Based in Hyderabad, India (IST), happy to overlap with US, UK and EU teams.
